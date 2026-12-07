@@ -1,0 +1,9 @@
+# /S.Hussain dental clinic/
+
+Canonical Origin: https://haseeb-demo.github.io/s-hussain-dental-clinic
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/s-hussain-dental-clinic/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/s-hussain-dental-clinic/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/s-hussain-dental-clinic/robots.txt): Crawler rules and permissions.
